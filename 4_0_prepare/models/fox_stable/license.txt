@@ -1,0 +1,11 @@
+Model Information:
+* title:	Shhh! It's a Minecraft fox. Looks sleepy.
+* source:	https://sketchfab.com/3d-models/shhh-its-a-minecraft-fox-looks-sleepy-a9cf541907884cf5a32ca56370638fae
+* author:	Valger (https://sketchfab.com/Valger)
+
+Model License:
+* license type:	CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions can not be distributed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Shhh! It's a Minecraft fox. Looks sleepy." (https://sketchfab.com/3d-models/shhh-its-a-minecraft-fox-looks-sleepy-a9cf541907884cf5a32ca56370638fae) by Valger (https://sketchfab.com/Valger) licensed under CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)
